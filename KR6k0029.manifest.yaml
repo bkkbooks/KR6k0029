@@ -1,0 +1,285 @@
+canonical_identifier: bkk:krp/KR6k0029/v1
+canonical_location: https://kanripo.org/bkk/KR6k0029/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 根本說一切有部毘奈耶藥事
+  identifiers:
+    alt_id:
+    - T24n1448
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1448.xml
+    old_id: T24n1448
+  edition:
+    short: bkk
+editions:
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0029_000.yaml, hash: 'sha256:a93d04c072f4183d690c5450c85f82a2515ac97d71cf13be57b21db80a250b7f'}
+  - {seq: 1, filename: KR6k0029_001.yaml, hash: 'sha256:06b1c67baaaab971dddaaed040703c6efb5e49d3fc2fafde962a3feb544abd17'}
+  - {seq: 2, filename: KR6k0029_002.yaml, hash: 'sha256:7bf02374b63b621e18fb09e0a37c2b245b325d9d8c51f9fce13cdbf661dad37e'}
+  - {seq: 3, filename: KR6k0029_003.yaml, hash: 'sha256:91bf483d25003337d9d1e272f88346c11eaded24969b4ab4ec1f6a853a15d618'}
+  - {seq: 4, filename: KR6k0029_004.yaml, hash: 'sha256:c00a66b96f63f19d6e1a84d03e3937c271d3cdbe4c7289daea769da2bdf3ac06'}
+  - {seq: 5, filename: KR6k0029_005.yaml, hash: 'sha256:d99bf5be94e99241ea2384f84777f8991fa60fbd0ffc3dc0ef1a1ce530b3e062'}
+  - {seq: 6, filename: KR6k0029_006.yaml, hash: 'sha256:fb1b6a4e70b4bd223f3f0bd34ce419dac046591ba2b34a80d11a47f6500396ae'}
+  - {seq: 7, filename: KR6k0029_007.yaml, hash: 'sha256:8b2ea1465ba24d6b6e49708c6d7fa37123bbfd5f6fbcab1c584995fe61f7b95c'}
+  - {seq: 8, filename: KR6k0029_008.yaml, hash: 'sha256:ec04e09f3350d27de0f033b77218f36b74b2c7f57833fe4c3f66ea3dc141771d'}
+  - {seq: 9, filename: KR6k0029_009.yaml, hash: 'sha256:a1fa6046b68edd84991ddb8c23e6daf5e9e373250ca7027c42af72346a5a1ce3'}
+  - {seq: 10, filename: KR6k0029_010.yaml, hash: 'sha256:f8cd73cfe55bc7b7372bd374dca863e8ba84335ecfee4e8ef9c59c87320e5fbb'}
+  - {seq: 11, filename: KR6k0029_011.yaml, hash: 'sha256:5c6242860beab716f6b6f0486361963835df261df9d65e87814cdecb5d23ddaa'}
+  - {seq: 12, filename: KR6k0029_012.yaml, hash: 'sha256:f0c557b5eccabbf8ae906491dd73d6ab1e4dffe58124331122c9a7b15fc269be'}
+  - {seq: 13, filename: KR6k0029_013.yaml, hash: 'sha256:adafdf2a5fc52feccea375fd53f3ff9d5d4ffe851b20befffaeec9f49daacada'}
+  - {seq: 14, filename: KR6k0029_014.yaml, hash: 'sha256:a28843efd8b69f2fad5298e5946bdbf7ae54b11502023536b3cd7f5240c74f20'}
+  - {seq: 15, filename: KR6k0029_015.yaml, hash: 'sha256:e65c0a5f7ff6101ff94ce622fa2c49907ab7ee2fbd1ae2360b680dd9f0f908ef'}
+  - {seq: 16, filename: KR6k0029_016.yaml, hash: 'sha256:73d94789208b00914f13cba602a0283c756e5f35cbb4266fb43fe6fffde71e09'}
+  - {seq: 17, filename: KR6k0029_017.yaml, hash: 'sha256:586661825bc0300c51a02a5f3ba119ceee8dc4aadbc7f7e077a68458cf67c23a'}
+  - {seq: 18, filename: KR6k0029_018.yaml, hash: 'sha256:82300ad417da7e046d4ca93a441f7267f14623741f484051fc1c8cefdac8ef4d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0029_001.markers.yaml, hash: 'sha256:110b6d8692d021d2c7acc4b3bd916f89ea2b7e75c1a3e3a151bfaf278bb8dac6'}
+  - {seq: 2, role: markers, filename: assets/KR6k0029_002.markers.yaml, hash: 'sha256:ae36edf6a48a820d0f4863a40f79ab4cc6447b2ce2cc2ea1c10cbd497615e745'}
+  - {seq: 3, role: markers, filename: assets/KR6k0029_003.markers.yaml, hash: 'sha256:0893d2cae209edbe5beb9de7acb72a46ca18efc7dcd9871bda65116b564fc726'}
+  - {seq: 4, role: markers, filename: assets/KR6k0029_004.markers.yaml, hash: 'sha256:b030aa9c92544526674a0764ce39cc916aa6e15dcc34d4a4a87d9162d4af7289'}
+  - {seq: 5, role: markers, filename: assets/KR6k0029_005.markers.yaml, hash: 'sha256:b7cbecfc77731e7a424c24267d85056c60b505c3b0151d4501583cb55db4d33b'}
+  - {seq: 6, role: markers, filename: assets/KR6k0029_006.markers.yaml, hash: 'sha256:1c9a25fcd6d764582b21a480e664e172c17a401b08687b0f670755f72da02de7'}
+  - {seq: 7, role: markers, filename: assets/KR6k0029_007.markers.yaml, hash: 'sha256:be648fe0e1b059486fec304956e7203ad038ad96a35398c05b58c0fc6176bd7a'}
+  - {seq: 8, role: markers, filename: assets/KR6k0029_008.markers.yaml, hash: 'sha256:102d2b29f0438742794f3d4074d813026d51f7f5c27ce927db28b230f0f4e1f4'}
+  - {seq: 9, role: markers, filename: assets/KR6k0029_009.markers.yaml, hash: 'sha256:3b615680b522c140a07f0233ee381623122f260c2d0688cf355c39a2cbcfc9fb'}
+  - {seq: 10, role: markers, filename: assets/KR6k0029_010.markers.yaml, hash: 'sha256:b4312832d50b205f3be666e502758673f30508ec026cd1a7f6c39e3383a5e55e'}
+  - {seq: 11, role: markers, filename: assets/KR6k0029_011.markers.yaml, hash: 'sha256:285e7c0b6d73dcb8ed49723adbb41ece047cf2f7908d7be3362d14e19d71dc58'}
+  - {seq: 12, role: markers, filename: assets/KR6k0029_012.markers.yaml, hash: 'sha256:19cd74dd4fa6a57291b24181ca62e0750907de2f4d30e379dd8cb0ca322254b2'}
+  - {seq: 13, role: markers, filename: assets/KR6k0029_013.markers.yaml, hash: 'sha256:98e4626774e687bbed4e6d656fc43cc92e64745bc5525c632ee9168689840724'}
+  - {seq: 14, role: markers, filename: assets/KR6k0029_014.markers.yaml, hash: 'sha256:4a696a67cb716a80a0ae1b3baab7137c5a578a727746a79f35f1e0cfb420c07d'}
+  - {seq: 15, role: markers, filename: assets/KR6k0029_015.markers.yaml, hash: 'sha256:076e2089a9b319833f20d864f171ec35b82b9a072d0312150b876251339f73c7'}
+  - {seq: 16, role: markers, filename: assets/KR6k0029_016.markers.yaml, hash: 'sha256:f9ec6c970db3eff7a3b0671104293ddd5d32e35f7d243eef2bf1c0201efd5579'}
+  - {seq: 17, role: markers, filename: assets/KR6k0029_017.markers.yaml, hash: 'sha256:7032da2b531b89d136165ffa9d3be44cea0459b3bd370a5083342e7b229b3186'}
+  - {seq: 18, role: markers, filename: assets/KR6k0029_018.markers.yaml, hash: 'sha256:541df55f94481c17e4a979a9ceffafd740029ccb36926e7659b1349aa72541f5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0029_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6226
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第一'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0029_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6263
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第二'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0029_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6779
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第三'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0029_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6293
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第四'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0029_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 5727
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第五'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0029_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 6213
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第六'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0029_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 6476
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第七'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0029_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 6261
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第八'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0029_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 6780
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第九'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0029_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 6792
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十'
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6k0029_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 6345
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6k0029_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 6762
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6k0029_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 7089
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6k0029_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 8411
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6k0029_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 8006
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6k0029_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 7178
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6k0029_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 7332
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6k0029_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 7436
+  label: '根本說一切有部毘奈耶藥事
+
+    卷第十八'
+  type: juan
+  level: 1
+hash: sha256:a9e5a78540d8032b1269d69fa9fc84441e49bf09c6de9a6a3afd123a206a4d1e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
